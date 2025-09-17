@@ -1,0 +1,40 @@
+[
+   
+    {
+        "id": 1,
+        "title": "សម្លរខ្មែរ",
+        "image": "https://cdn.sabay.com/cdn/media.sabay.com/media/Rice_Project/Rice_Sre_khmer/Food_recipe/5e9bd2c861041_1587270300_medium.jpg",
+        "dis": "best khmer food for your",
+        "price": 10
+    },
+    {
+        "id": 2,
+        "title": "សម្លរក្រកួន",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHXodBKwyH_4owJHsQIAiPZzDnM8__mW08K-2UdEnc7FRxc-92e2mXL8OXjRhaMHc_3S0&usqp=CAU.jpg",
+        "dis": "best khmer food for your",
+        "price": 10
+    },
+    {
+        "id": 3,
+        "title": "សម្លររពៅ",
+        "image": "https://oss6.tnaot.com/tnaot/image/2022/10/17/c57a9769c1f24849b0fa16354d488b0f.jpg",
+        "dis": "best khmer food for your",
+        "price": 10
+    },
+     {
+        "id": 4,
+        "title": "សម្លរម្ជូរយួន",
+        "image": "https://jongphov.com/wp-content/uploads/2021/08/%E1%9E%98%E1%9F%92%E1%9E%87%E1%9E%BB%E1%9E%9A%E1%9E%99%E1%9E%BD%E1%9E%93%E1%9E%8F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%9A%E1%9F%89%E1%9E%9F.jpg",
+        "dis": "best khmer food for your",
+        "price": 10
+    },
+     {
+        "id": 5,
+        "title": "សម្លរប្រលិត",
+        "image": "https://oss7.tnaot.com/tnaot/image/2023/02/07/2fe8846aab3442ed8e3524bc6c47b333.jpg",
+        "dis": "best khmer food for your",
+        "price": 10
+    }
+]
+
+    
